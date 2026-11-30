@@ -1,12 +1,17 @@
-C# 
-Om projektet:
+C# om projektet:
 
 Jag använder:
+
 Visual Studio Code
+
 C#
+
 .NET SDK
+
 Git
+
 GitHub
+
 
 Övningar:
 FizzBuzz:
@@ -25,6 +30,7 @@ Exercise 3: For-loopar.
 Exercise 4: Arrayer.
 
 Exercise 5: Metoder och funktioner.
+
 
 Hur man kör projektet
 1.	Visual Studio Code
