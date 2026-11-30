@@ -1,17 +1,7 @@
 C# om projektet:
 
-Jag använder:
-
-Visual Studio Code
-
-C#
-
-.NET SDK
-
-Git
-
-GitHub
-
+Jag använder: 
+Visual Studio Code, C#, .NET SDK, Git, GitHub.
 
 Övningar:
 FizzBuzz:
