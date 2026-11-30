@@ -1,7 +1,7 @@
 class Exercise1
 {
-    // public static void Run() — this is the "start button"
-    public static void Run()
+
+    public static void Run()    // public static void Run() this is the "start button"
     {
         int age = 25;
         double salary = 35000.50;

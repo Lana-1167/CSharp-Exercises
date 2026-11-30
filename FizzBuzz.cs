@@ -5,7 +5,7 @@ class FizzBuzz
 
     public static void Run()
     {
-        string input = Console.ReadLine() ?? "";
+        string input = Console.ReadLine() ?? "";    //?? "" — if there is no input, an empty string is used
 
         string[] numbers = input.Split(' ');
 
